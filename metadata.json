@@ -1,0 +1,6 @@
+{
+  "name": "Instrumen Monev ASAS",
+  "description": "Aplikasi digital Instrumen Monitoring dan Evaluasi Asesmen Sumatif Akhir Semester (ASAS) lengkap dengan rekapitulasi otomatis dan cetak dokumen resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
